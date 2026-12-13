@@ -1,1 +1,3 @@
+Sitemap: https://limternpoh.github.io/sitemap.xml
 Sitemap: https://limternpoh.github.io/about_lim_tern_poh/sitemap.xml
+Sitemap: https://limternpoh.github.io/about_lim_tern_poh/sitemap.txt
